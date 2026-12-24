@@ -1,0 +1,15 @@
+@source "../../../Admin/frontend/src";
+@source "../../../User/frontend/src";
+@import "tailwindcss";
+@import "./style/login.css";
+@theme inline {
+  --color-navy: var(--admin-navy);
+  --color-ink: var(--admin-ink);
+  --color-mint: var(--admin-mint);
+  --color-magenta: var(--admin-magenta);
+  --color-rose: var(--admin-rose);
+  --color-canvas: var(--admin-canvas);
+  --color-muted: var(--admin-muted);
+  --color-line: var(--admin-border);
+  --color-action: var(--admin-action);
+}

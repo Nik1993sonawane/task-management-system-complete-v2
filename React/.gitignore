@@ -1,0 +1,13 @@
+# Install dependencies inside each application when needed.
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.local
+*.log
+.DS_Store
+.vscode/
+.idea/

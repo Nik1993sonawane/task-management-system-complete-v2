@@ -1,0 +1,48 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# PHP / Laravel
+vendor/
+**/vendor/
+storage/logs/
+bootstrap/cache/*.php
+
+# Database backups
+database-backup/
+**/database-backup/
+*.sql
+*.bak
+*.dump
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+
+# Private database query notes
+/Database/Query.txt
+/backend/laravel-api/database/Query.txt

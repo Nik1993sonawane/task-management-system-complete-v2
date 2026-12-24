@@ -1,0 +1,11 @@
+venv/
+venv_broken/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+staticfiles/
+*.sqlite3
+.vscode/
+.idea/

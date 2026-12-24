@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-user-canvas: var(--user-canvas);
+  --color-user-surface: var(--user-surface);
+  --color-user-ink: var(--user-ink);
+  --color-user-muted: var(--user-muted);
+  --color-user-border: var(--user-border);
+  --color-user-navy: var(--user-navy);
+  --color-user-teal: var(--user-teal);
+  --color-user-magenta: var(--user-magenta);
+  --color-user-purple: var(--user-purple);
+}
